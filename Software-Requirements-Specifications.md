@@ -1,5 +1,5 @@
 # Software Requirements Specification
-## CodeClash Gaming Platform
+## CodeClash 
 **Version:** 1.0
 
 ---
