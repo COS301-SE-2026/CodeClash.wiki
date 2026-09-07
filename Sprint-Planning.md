@@ -11,36 +11,36 @@ This document will be used to split features into tasks and keep track of what's
 
 ### What needs to be done 
 
-- [] Integrate updated 
-   - [] Maths marking
+- [ ] Integrate updated 
+   - [ ] Maths marking
    - [x] Programming flow
    - [x] Achievemnts and Friends System
-- [] Integrate Animations
-- [] Update Deployment
-  - [x] Setup RDS Connection
-  - [] Setup CD Pipeline to automate deployment (in progress)
-  - [] Deploy Judge0 (in progress)
-  - [] Setup ECR to provision the deployed instance (??? might not need)
-- [] Update deployment diagram
-- [] Testing for all components 
-  - [] Frontend 
-    - [] View Models
-    - [] Contexts
-  - [] Backend
-    - [] Services
-    - [] Systems
-    - [] Controllers
-    - [] Integration
-  - [] NFR
-    - [] Security
-    - [] Performance
-    - [] Scalability
-    - [] Reliability
-    - [] Usability
-    - [] Maintainability
-    - [] Auditability
-- [] Update API Service Contracts 
-- [] Look through any other documentation
+- [ ] Integrate Animations
+- [ ] Update Deployment
+   - [x] Setup RDS Connection
+ - [ ] Setup CD Pipeline to automate deployment (in progress)
+ - [ ]  Deploy Judge0 (in progress)
+ - [ ] Setup ECR to provision the deployed instance (??? might not need)
+- [ ]  Update deployment diagram
+- [ ]  Testing for all components 
+  - [ ]  Frontend 
+    - [ ]  View Models
+    - [ ]  Contexts
+  - [ ] Backend
+    - [ ] Services
+    - [ ] Systems
+    - [ ] Controllers
+    - [ ] Integration
+- [ ] NFR
+  - [ ]  Security
+  - [ ] Performance
+  - [ ] Scalability
+  - [ ] Reliability
+  - [ ] Usability
+  - [ ] Maintainability
+  - [ ] Auditability
+- [ ] Update API Service Contracts 
+- [ ] Look through any other documentation
 
 ### Current Plan
 
