@@ -2,37 +2,37 @@
 
 ## User
 
-- [ ] Register an account
+- [x] Register an account **Needs Upgrading
     - Actor: User
     - TUCBW: User accesses the registration page
     - TUCEW: User is successfully registered or cancels the registration
 
-- [ ] Vew profile information
+- [x] View profile information
     - Actor: User
     - TUCBW: User selects profile icon
     - TUCEW: profile page loads and users can see their information
 
-- [ ] Edit profile information
+- [x] Edit profile information
     - Actor: User
     - TUCBW: User selects 'edit' button on profile page
     - TUCEW: User saves edits
 
-- [ ] View match history
+- [x] View match history **Needs Upgrading
     - Actor: User
-    - TUCBW: User selects 'history' button on a game 
+    - TUCBW: User selects 'Match history' in the side bar
     - TUCEW: User can see the game history 
 
-- [ ] View game leaderboard
+- [x] View game leaderboard
     - Actor: User
-    - TUCBW: User selects the leaderboard button on a game
-    - TUCEW: User can see the top 5 players of that game
+    - TUCBW: User selects the leaderboard on the sidebar
+    - TUCEW: User can see the global and league leaderboard
 
-- [ ] View game results
+- [x] View game results  **Needs Upgrading
     - Actor: User
-    - TUCBW: User selects the result button of a game
+    - TUCBW: User finish a game, or select a match history log 
     - TUCEW: User can see the result for the matches of that game
 
-- [ ] Vew submitted report 
+- [ ] View submitted report 
     - Actor: User
     - TUCBW: User selects the report they want to view
     - TUCEW: User can see the details of the report
@@ -44,22 +44,22 @@
 
 ## Player
 
-- [ ] View Elo and ranking
+- [x] View Elo
     - Actor: Player
-    - TUCBW: Player selects 'Elo and ranking' on their profile
-    - TUCEW: ELo and ranking page loads and player can see their information
+    - TUCBW: Player open the dashboard
+    - TUCEW: Elo is displayed on the dashboard
 
-- [ ] Select game mode
+- [x] Select game mode
     - Actor: Player
     - TUCBW: Selects a game to be played
     - TUCEW: Selects one of the game mode options
 
-- [ ] Enter ranked game
+- [x] Enter ranked game
     - Actor: Player
     - TUCBW: player selects a game to play
     - TUCEW: player is matched with an opponent and the game begins
 
-- [ ] Submit solution
+- [x] Submit solution
     - Actor: Player
     - TUCBW: player begins typing their solution
     - TUCEW: player clicks the 'submit' button
@@ -67,7 +67,7 @@
 - [ ] View programming solution output
     - Actor: Player
     - TUCBW: Player clicks the 'submit' button on their programming question
-    - TUCEW: Player can veiw the output of test cases run with their solution
+    - TUCEW: Player can view the output of test cases run with their solution
 
 - [ ] Invite friends
     - Actor: Player 
@@ -76,10 +76,10 @@
 
 - [ ] Create cheating report 
     - Actor: Player
-    - TUCBW: Player selects the 'create report' button on a game page
+    - TUCBW: Player selects the 'create report' button on a reporting page
     - TUCEW: Player submits or cancels the report
 
-- [ ] Create question error report 
+- [ ] Create question error report ***(might connect to community question pool)
     - Actor: Player
     - TUCBW: Player selects 'create report' button on question page
     - TUCEW: Player submits or cancel report
@@ -94,7 +94,7 @@
     - TUCBW: Player selects the 'delete' button on a report
     - TUCEW: Players confirms or cancels deletion
 
-- [ ] Create a cheating appeald
+- [ ] Create a cheating appeal
     - Actor: Player
     - TUCBW: Player selects 'appeal' on a cheating report
     - TUCEW: Player submits or cancel the appeal
@@ -109,12 +109,12 @@
     - TUCBW: Player selects the 'delete' button on an appeal
     - TUCEW: Player confirms or cancels deletion
 
-- [ ] Earn achievements
+- [x] Earn achievements
     - Actor: Player
     - TUCBW: Player completes games and meets achievement criteria
     - TUCEW: Player is notified of achievements earned
 
-- [ ] View achievements
+- [x] View achievements
     - Actor: Player
     - TUCBW: Player selects 'achievements' on their profile
     - TUCEW: Players can see their earned achievements
