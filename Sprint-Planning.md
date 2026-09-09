@@ -12,14 +12,14 @@ This document will be used to split features into tasks and keep track of what's
 ### What needs to be done 
 
 - [ ] Integrate updated 
-   - [ ] Maths marking
+   - [x] Maths marking
    - [x] Programming flow
    - [x] Achievemnts and Friends System
-- [ ] Integrate Animations
-- [ ] Update Deployment
+- [x] Integrate Animations
+- [x ] Update Deployment
    - [x] Setup RDS Connection
  - [ ] Setup CD Pipeline to automate deployment (in progress)
- - [ ]  Deploy Judge0 (in progress)
+ - [x]  Deploy Judge0 (in progress)
  - [ ] Setup ECR to provision the deployed instance (??? might not need)
 - [ ]  Update deployment diagram
 - [ ]  Testing for all components 
