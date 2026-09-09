@@ -1,13 +1,4 @@
-# Continuous Sprint Planning 
-
-## Introduction
-
-Continuos planning for sprint.
-Everyone needs to regulary check and update this doc so we can stay up to date on what still needs to be done 
-
-This document will be used to split features into tasks and keep track of what's being done. It will essentially support the project board
-
-## Demo 3 Redo
+# Demo 3 Redo
 
 ### What needs to be done 
 
